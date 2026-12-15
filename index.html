@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ベチィ プロダクション | BECHI PRODUCTION</title>
+  <meta name="description" content="自分が良いと思ったアプリを作って、みんなが楽しく過ごせるようなアプリやゲームを届ける個人開発スタジオ「ベチィ プロダクション」の公式ページです。" />
+  <link rel="icon" type="image/png" href="./assets/logo-shiba.png" />
+  <link rel="apple-touch-icon" href="./assets/logo-shiba.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- Decorative floating shapes -->
+  <div class="bg-decor" aria-hidden="true">
+    <span class="shape shape-1"></span>
+    <span class="shape shape-2"></span>
+    <span class="shape shape-3"></span>
+    <span class="shape shape-4"></span>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mini" aria-label="ベチィ プロダクション トップへ">
+        <img src="./assets/logo-shiba.png" alt="" class="brand-mini-icon" width="36" height="36" />
+        <span class="brand-mini-name">ベチィ プロダクション</span>
+      </a>
+      <nav class="site-nav" aria-label="メインナビゲーション">
+        <a href="#about">About</a>
+        <a href="#apps">Apps</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="logo-stage">
+          <button
+            type="button"
+            id="hero-logo-btn"
+            class="logo-button"
+            aria-label="ベチィ プロダクションの柴犬ロゴ（クリックでリアクション）"
+            title="クリックしてみてね！"
+          >
+            <img
+              src="./assets/logo-shiba.png"
+              alt="鈴のついた首輪をしているローポリ×カートゥーン調の柴犬ロゴ"
+              class="hero-logo"
+              width="240"
+              height="240"
+            />
+          </button>
+          <span id="bonk-pop" class="bonk-pop" aria-hidden="true">チリン♪</span>
+        </div>
+
+        <p class="en-badge">BECHI PRODUCTION</p>
+        <h1 class="hero-title">ベチィ プロダクション</h1>
+        <p class="hero-lead">
+          自分が「良いな！」と思ったアプリを作って、<br class="sp-hide" />
+          みんなが楽しく過ごせるアプリやゲームを届けます。
+        </p>
+
+        <div class="hero-actions">
+          <a href="#apps" class="btn btn-primary">アプリを見る</a>
+          <a href="#about" class="btn btn-secondary">ベチィって？</a>
+        </div>
+
+        <a href="#about" class="scroll-cue" aria-label="下へスクロール">
+          <span>SCROLL</span>
+          <span class="scroll-arrow" aria-hidden="true">↓</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- About / Story Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">ABOUT US</span>
+          <h2 class="section-title">ベチィ プロダクションのこと</h2>
+        </div>
+
+        <div class="story-grid">
+          <article class="pop-card story-card reveal">
+            <div class="card-badge badge-orange">✨ 想い</div>
+            <h3>楽しく過ごせるアプリとゲームを</h3>
+            <p>
+              「これがあったら面白いな」「自分が毎日触りたくなるな」と思えるアイデアを、ひとつずつカタチにしています。
+            </p>
+            <p>
+              派手じゃなくても、ふとした時間に開いてほっとできたり、クスッと笑えたり。みんなの毎日がちょっと楽しくなるようなアプリやゲームを目指して制作しています。
+            </p>
+          </article>
+
+          <article class="pop-card story-card reveal reveal-delay-1">
+            <div class="card-badge badge-blue">🐕 名前の由来</div>
+            <h3>「ベティ」じゃなくて「ベチィ」</h3>
+            <p>
+              昔飼っていた犬の名前は「ベティ」でした。でも、お墓に書かれていた名前は「ベチィ」。
+            </p>
+            <p>
+              おじいちゃんが「ティ」をうまく書けなくて、「チィ」になっていたんです。ディズニーじゃなくて「デズニー」になっちゃうみたいな、あの愛おしい感じ。肩の力が抜けた温かさとユーモアを忘れないように、この名前にしました。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Apps & Games Section -->
+    <section id="apps" class="section section-tinted">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">APPS &amp; GAMES</span>
+          <h2 class="section-title">つくっているアプリ</h2>
+          <p class="section-desc">Google Play 向けにリリース・開発中のアプリやゲームたちです。</p>
+        </div>
+
+        <div class="apps-grid">
+          <!-- App 1: World Radio -->
+          <article class="pop-card app-card reveal">
+            <div class="app-card-top">
+              <img
+                src="./apps/worldradio/assets/icon.png"
+                alt="World Radio アプリアイコン"
+                class="app-icon"
+                width="84"
+                height="84"
+              />
+              <div class="app-meta">
+                <span class="status-pill status-ready">Android / Google Play 公開準備中</span>
+                <h3 class="app-name">World Radio</h3>
+                <p class="app-tagline">ボタンひとつで、世界中のラジオとローポリ 3D 風景を旅するアプリ</p>
+              </div>
+            </div>
+
+            <p class="app-summary">
+              深夜のテレビの環境映像のように、世界中のインターネットラジオをランダムに選局しながら、現地の時間と天気に連動するローポリ 3D 風景をぼんやり眺められるラジオアプリです。
+            </p>
+
+            <ul class="feature-tags" aria-label="主な特徴">
+              <li>🎲 ランダム選局 &amp; 履歴戻し</li>
+              <li>🏙️ 天気連動ローポリ 3D 風景</li>
+              <li>🌐 3D 地球儀 ⇔ 2D 地図</li>
+              <li>🎧 バックグラウンド再生</li>
+            </ul>
+
+            <div class="app-links">
+              <a href="./privacy-policy.html" class="btn btn-small btn-secondary">
+                プライバシーポリシー
+              </a>
+            </div>
+          </article>
+
+          <!-- App 2: Coming Soon (Template for future apps) -->
+          <article class="pop-card app-card app-card-soon reveal reveal-delay-1">
+            <div class="soon-inner">
+              <div class="soon-emoji" aria-hidden="true">🎮</div>
+              <span class="status-pill status-soon">COMING SOON</span>
+              <h3 class="app-name">次のアプリ・ゲームを企み中…</h3>
+              <p class="app-summary">
+                新しいアプリやゲームもコツコツ準備しています。できあがったらここに追加していきます！
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="pop-card contact-card reveal">
+          <span class="section-kicker">CONTACT</span>
+          <h2 class="section-title">お問い合わせ</h2>
+          <p class="contact-desc">
+            アプリのご感想、不具合のご報告、お問い合わせなどがありましたら、お気軽にメールにてご連絡ください。
+          </p>
+          <a href="mailto:support.kishudensan@gmail.com" class="btn btn-primary contact-btn">
+            ✉️ support.kishudensan@gmail.com
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">ベチィ プロダクション / BECHI PRODUCTION</p>
+      <p class="footer-copy">&copy; 2026 ベチィ プロダクション All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
