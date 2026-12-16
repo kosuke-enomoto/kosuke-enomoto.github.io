@@ -1,6 +1,21 @@
 (() => {
   'use strict';
 
+  // 0. 50/50 random mascot logo (regular vs chubby Shiba Inu)
+  const isChubby = Math.random() < 0.5;
+  if (isChubby) {
+    const chubbySrc = './assets/logo-shiba-chubby.png';
+    const heroLogo = document.querySelector('.hero-logo');
+    const miniLogo = document.querySelector('.brand-mini-icon');
+    if (heroLogo) {
+      heroLogo.src = chubbySrc;
+      heroLogo.alt = '鈴のついた首輪をしているぽっちゃりローポリ×カートゥーン調の柴犬ロゴ';
+    }
+    if (miniLogo) {
+      miniLogo.src = chubbySrc;
+    }
+  }
+
   // 1. Scroll reveal animation via IntersectionObserver
   const revealElements = document.querySelectorAll('.reveal');
 
